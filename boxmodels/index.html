@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Models</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: azure;
+            color: #333;
+            font-family: poppins;      
+        }
+        .box1{
+            height: 200px;
+            width: 200px;
+            background-color: #333;
+            border: 2px solid yellow;
+            border-radius: 5px;
+        }
+        .box2{
+            margin-top: 10px;
+            height: 200px;
+            width:200px;
+            background-color: brown;
+            border: 5px dotted lawngreen;
+            border-radius: 10px 20px 30px 50px;
+        }
+        span{
+            display: inline-block;
+            height: 200px;
+            width: 200px;
+            background: #000;
+            color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <!-- BOX MODELS -->
+     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores, iusto ratione? Possimus qui error voluptatum, eligendi odit nemo sint ut maiores, incidunt fuga quas dolore culpa vel inventore perferendis. Dolorum?</p>
+     <article>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eos minima recusandae ullam, quo quos inventore, ex ab delectus quaerat quis neque ut obcaecati! Architecto repellat dolor alias voluptas eum?</article>
+     <progress value="10" max="120"></progress>
+     <div class="box1" ></div>
+     <div class="box2"></div>
+     <div class="box3"></div>
+     <span>Lorem, ipsum dolor.</span>
+</body>
+</html>

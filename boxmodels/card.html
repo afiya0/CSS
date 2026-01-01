@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Funny Profile Card – Drama Queen Edition</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: azure;
+        text-align: center;
+        padding-top: 40px;
+      }
+
+      .card {
+        width: 300px;
+        background-color: blueviolet;
+        border: 10px solid palegoldenrod;
+        border-radius: 20px;
+        padding: 20px;
+        display: inline-block;
+      }
+
+      .card h1 {
+        font-family: "Oleo Script", cursive;
+        color: rgb(255, 255, 255);
+        margin-bottom: 10px;
+      }
+
+      .card p {
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        line-height: 1.5;
+        color: white;
+        margin-bottom: 15px;
+        text-align: left;
+      }
+
+      .cardimg img {
+        width: 200px;
+        height: 200px;
+        border: 2px solid goldenrod;
+        border-radius: 20px;
+        margin-bottom: 15px;
+      }
+
+      button {
+        margin: 5px;
+        padding: 10px 15px;
+        background-color: rgb(204, 150, 255);
+        border: none;
+        border-radius: 20px;
+        font-family: system-ui, sans-serif;
+        font-size: 1em;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: gold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>CSS Wizard 🧙‍♀️</h1>
+
+      <p>
+        She is a drama queen of CSS. Her favorite spell is
+        <strong>display: inline-block</strong>, which looks inline but behaves
+        like a block with full control over spacing.
+      </p>
+
+      <div class="cardimg">
+        <img src="img/♡.jpg" alt="Drama Queen CSS Wizard" />
+      </div>
+
+      <button>Accepted</button>
+      <button>Rejected</button>
+    </div>
+  </body>
+</html>

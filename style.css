@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: poppins, sans-serif;
+    background-color: antiquewhite;
+    color: #333;
+}
+article{
+    font-size: 20px;
+    font-family: lato;
+    color: cadetblue;
+    background-color: black;
+    border-radius: 20px;
+    margin: 10px;
+    padding: 10px;
+    line-height: 30px;
+}
+a{
+    color:orange;
+    text-decoration-line: none;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+em{
+    font-weight: 900;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2em;
+}
+figcaption{
+    font-variant: small-caps;
+    font-style: oblique;
+}
